@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LAPORAN ANALISIS DAN PERANCANGAN SISTEM
 # APLIKASI FINTRACK — FINANCIAL TRACKING APPLICATION
 
@@ -2297,3 +2298,6 @@ Untuk pengembangan lebih lanjut, berikut adalah saran-saran yang dapat diimpleme
 **Dokumen ini disusun berdasarkan analisis mendalam terhadap source code aplikasi FinTrack (Financial Tracking Application).**
 
 *Terakhir diperbarui: 26 Juli 2026*
+=======
+# APSI-PRAKTIKUM-9
+>>>>>>> de2b1bfec0cb546bf574ed64a045b96e25cc6be6
